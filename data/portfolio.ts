@@ -1,6 +1,6 @@
 export const profile = {
   name: "Gerónimo Méndez",
-  title: "Desarrollador Web Full-Stack | E-commerce & Marketplace",
+  title: "Desarrollador Web Full-Stack",
   email: "geromendez199@gmail.com",
   phone: "+54 9 3492 680779",
   whatsapp: "https://wa.me/5493492680779",
@@ -8,7 +8,8 @@ export const profile = {
   github: "https://github.com/geromendez199",
   location: "Rafaela, Santa Fe, Argentina",
   intro:
-    "Creo tiendas y paneles para que los comercios puedan gestionar pedidos, precios y stock en un solo lugar.",
+    "Trabajo con Next.js y TypeScript. Desarrollo aplicaciones en producción que conectan las ventas online y en sucursal con la gestión de pedidos y stock.",
+  availability: "Disponible para empleo",
   bio: "Estudio Ingeniería en Computación en la UNRaf y trabajo como desarrollador full-stack. En Insupec gestiono ventas en el local, la tienda online y Mercado Libre. Esa experiencia guía cómo diseño las herramientas que uso a diario. También hago fotografía y filmación aérea con drones.",
   cv: "/cv-geronimo-mendez.pdf",
   status: "Disponible para proyectos y posiciones full-stack",
@@ -32,6 +33,9 @@ export const categories = [
 export const projects: Project[] = [
   {
     name: "Insupec",
+    role: "Desarrollo web",
+    scope:
+      "Desarrollé la tienda y el panel que uso en mi trabajo comercial para gestionar productos, pedidos e inventario.",
     url: "https://www.insupec.com.ar",
     subtitle: "Tienda online + panel de administración | Insumos pecuarios",
     categories: ["E-commerce"],
@@ -46,6 +50,9 @@ export const projects: Project[] = [
   },
   {
     name: "El Yagua Hospital Veterinario",
+    role: "Desarrollo web",
+    scope:
+      "Integré la tienda y el punto de venta en un panel que reúne caja, cobros y facturación ARCA.",
     url: "https://elyagua.com",
     subtitle: "Tienda online + panel de gestión integral | Rafaela",
     categories: ["E-commerce", "SaaS / Paneles"],
@@ -59,6 +66,9 @@ export const projects: Project[] = [
   },
   {
     name: "ETVEK",
+    role: "Desarrollo web",
+    scope:
+      "Desarrollé el formulario con detección de zona horaria y el panel para gestionar las admisiones.",
     url: "https://etvek-web.vercel.app",
     subtitle:
       "Sitio institucional + panel | Estudio Técnico Vocal de Eliana Kestler",
@@ -73,6 +83,9 @@ export const projects: Project[] = [
   },
   {
     name: "Forrajería Guntern",
+    role: "Desarrollo web",
+    scope:
+      "Conecté el carrito con WhatsApp y desarrollé la gestión de precios y stock con importación desde Excel.",
     url: "https://guntern-tienda.vercel.app",
     subtitle: "Tienda con pedidos por WhatsApp + panel | Rafaela",
     categories: ["E-commerce"],
@@ -86,6 +99,9 @@ export const projects: Project[] = [
   },
   {
     name: "Sofir Studio",
+    role: "Desarrollo web",
+    scope:
+      "Implementé la gestión de contenidos, la recepción de archivos y la calculadora de costos y precios.",
     url: "https://www.sofirstudio.website",
     subtitle:
       "Sitio profesional + panel de contenidos | Medios audiovisuales y digitales",
@@ -99,20 +115,10 @@ export const projects: Project[] = [
     badge: "",
   },
   {
-    name: "Tuki",
-    url: "https://tuki-app.com.ar",
-    subtitle: "Reservas de canchas de pádel, tenis y fútbol 5",
-    categories: ["Reservas"],
-    problem:
-      "Encontrar una cancha libre para el grupo sin tener que consultar precios y horarios en cada club.",
-    site: "En Tuki elegís la ciudad y el deporte, comparás horarios disponibles y precios, y reservás una cancha de pádel, tenis o fútbol 5. En Mis turnos podés consultar tus reservas.",
-    panel: "",
-    image: "/proyectos/tuki.webp",
-    color: "#002d68",
-    badge: "En desarrollo / Versión de prueba",
-  },
-  {
     name: "Rafaela Tech",
+    role: "Desarrollo web",
+    scope:
+      "Implementé la búsqueda por características del equipo y la gestión de avisos para vendedores.",
     url: "https://rafaelatech.com/",
     subtitle: "Marketplace de equipos Apple nuevos y usados en Rafaela",
     categories: ["Marketplace"],
@@ -125,6 +131,9 @@ export const projects: Project[] = [
   },
   {
     name: "Hipermascota Rafaela",
+    role: "Desarrollo web",
+    scope:
+      "Desarrollé el catálogo y el carrito para enviar el detalle del pedido y los datos de entrega por WhatsApp.",
     url: "https://hipermascotarafaelaweb.vercel.app/",
     subtitle: "Tienda de accesorios para mascotas con pedidos por WhatsApp",
     categories: ["E-commerce"],
@@ -134,6 +143,22 @@ export const projects: Project[] = [
     panel: "",
     image: "/proyectos/hipermascota.webp",
     color: "#548319",
+  },
+  {
+    name: "Tuki",
+    role: "Desarrollo web",
+    scope:
+      "Desarrollé la búsqueda de turnos por ciudad y deporte y la consulta de reservas.",
+    url: "https://tuki-app.com.ar",
+    subtitle: "Reservas de canchas de pádel, tenis y fútbol 5",
+    categories: ["Reservas"],
+    problem:
+      "Encontrar una cancha libre para el grupo sin tener que consultar precios y horarios en cada club.",
+    site: "En Tuki elegís la ciudad y el deporte, comparás horarios disponibles y precios, y reservás una cancha de pádel, tenis o fútbol 5. En Mis turnos podés consultar tus reservas.",
+    panel: "",
+    image: "/proyectos/tuki.webp",
+    color: "#002d68",
+    badge: "En desarrollo / Versión de prueba",
   },
 ];
 export const experience = [
@@ -183,7 +208,10 @@ export const stack = [
     "E-commerce & Operaciones",
     "Mercado Libre avanzado, Mercado Ads, gestión de catálogo, promociones, Mercado Envíos, reputación, posventa y métricas comerciales.",
   ],
-  ["Herramientas & Diseño", "GitHub, Codex, ChatGPT, AutoCAD 2D, SolidWorks."],
+  [
+    "Herramientas & Diseño",
+    "GitHub · Desarrollo asistido por IA (Codex, ChatGPT) · Diseño técnico (AutoCAD 2D, SolidWorks).",
+  ],
   ["Idiomas", "Español (Nativo) | Inglés (Intermedio / Alto)."],
 ];
 export const education = [
@@ -211,7 +239,12 @@ export type Project = {
   problem: string;
   site: string;
   panel: string;
+  role?: string;
+  scope?: string;
   stack?: string[];
+  gallery?: { src: string; alt: string }[];
+  highlights?: string[];
+  repoUrl?: string;
   badge?: string;
   image?: string;
   color: string;

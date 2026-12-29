@@ -2,12 +2,14 @@ import "@fontsource-variable/inter";
 import "./style.css";
 import { profile } from "../data/portfolio";
 const title = profile.name + " — " + profile.title;
-const description = profile.bio.split(". ").slice(0, 2).join(". ") + ".";
+const description = profile.intro;
 const url =
   process.env.SITE_URL ||
   (process.env.VERCEL_PROJECT_PRODUCTION_URL
     ? "https://" + process.env.VERCEL_PROJECT_PRODUCTION_URL
-    : undefined);
+    : "https://geromendez199.github.io/mi-portfolio/");
+const image = new URL("portfolio.png", url.endsWith("/") ? url : url + "/")
+  .href;
 export const metadata = {
   title,
   description,
@@ -21,12 +23,10 @@ export const metadata = {
     siteName: profile.name,
     locale: "es_AR",
     ...(url && {
-      images: [
-        { url: "/forma0.webp", width: 1200, height: 1200, alt: profile.name },
-      ],
+      images: [{ url: image, width: 1200, height: 630, alt: profile.name }],
     }),
   },
-  twitter: { card: "summary_large_image", title, description },
+  twitter: { card: "summary_large_image", images: [image], title, description },
 };
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (

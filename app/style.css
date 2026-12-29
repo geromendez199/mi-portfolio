@@ -158,7 +158,10 @@ section,
 footer {
   border-top: 1px solid var(--edge);
   padding: 60px 0;
-  scroll-margin-top: 73px;
+}
+#inicio,
+section[id] {
+  scroll-margin-top: 86px;
 }
 h2 {
   font-size: clamp(32px, 4vw, 52px);
@@ -281,9 +284,65 @@ dialog h2 {
 dialog h3 {
   font-size: 17px;
 }
-dialog .pill {
-  margin-top: 24px;
+dialog .icon {
+  position: sticky;
+  top: 10px;
+  background: var(--surface);
 }
+.shot {
+  display: block;
+  margin-top: 18px;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--edge);
+}
+.tags,
+.quick {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+.tags li {
+  border: 1px solid var(--edge);
+  color: var(--sub);
+  font-size: 13px;
+  padding: 3px 8px;
+  border-radius: 5px;
+}
+.quick {
+  gap: 22px;
+}
+.quick a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--accent);
+  font-size: 14px;
+  padding: 5px 0;
+}
+.quick a:hover {
+  text-decoration: underline;
+}
+.quick svg {
+  width: 15px;
+}
+.availability {
+  display: block;
+  margin-top: 4px;
+  color: var(--accent);
+}
+#stack .card:nth-child(-n + 2) {
+  border-top: 2px solid var(--accent);
+}
+@media (min-width: 800px) and (max-width: 1000px) {
+  .intro .pill {
+    padding: 12px 10px;
+    font-size: 13px;
+  }
+}
+
 .about,
 .row {
   display: grid;
@@ -351,7 +410,7 @@ nav a:hover,
     display: grid;
     grid-template-columns: 54% 42%;
     justify-content: space-between;
-    align-items: end;
+    align-items: center;
     padding: clamp(146px, 12vw, 190px) 0 clamp(68px, 7vw, 112px);
   }
   h1 {

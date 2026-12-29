@@ -40,6 +40,27 @@ function Preview({ project: p, index }: { project: Project; index: number }) {
     </div>
   );
 }
+function Tags({ items }: { items: string[] }) {
+  return (
+    <ul className="tags">
+      {items.map((item) => (
+        <li key={item}>{item}</li>
+      ))}
+    </ul>
+  );
+}
+function Screenshot({ src, alt }: { src: string; alt: string }) {
+  return (
+    <Image
+      className="shot"
+      src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + src}
+      alt={alt}
+      width={1440}
+      height={800}
+      sizes="(max-width: 700px) 90vw, 600px"
+    />
+  );
+}
 export default function Projects() {
   const [filter, setFilter] = useState(categories[0]);
   const [p, set] = useState(projects[0]);
@@ -82,6 +103,9 @@ export default function Projects() {
                   <ArrowUpRight />
                 </h3>
                 <p>{item.subtitle}</p>
+                {item.stack?.length ? (
+                  <Tags items={item.stack.slice(0, 4)} />
+                ) : null}
                 {item.badge && <small>{item.badge}</small>}
               </div>
             </button>
@@ -105,9 +129,16 @@ export default function Projects() {
           </button>
           <h2 id="project-title">{p.name}</h2>
           <small>{p.badge || p.categories.join(" · ")}</small>
+          {p.image && <Screenshot src={p.image} alt={"Portada de " + p.name} />}
           <h3>Problema</h3>
           <p>{p.problem}</p>
-          <h3>Solución · Sitio público</h3>
+          {p.role && (
+            <>
+              <h3>Mi rol · {p.role}</h3>
+              <p>{p.scope}</p>
+            </>
+          )}
+          <h3>Sitio público</h3>
           <p>{p.site}</p>
           {p.panel && (
             <>
@@ -117,18 +148,46 @@ export default function Projects() {
           )}
           {p.stack?.length ? (
             <>
-              <h3>Stack</h3>
-              <p>{p.stack.join(" · ")}</p>
+              <h3>Stack técnico</h3>
+              <Tags items={p.stack} />
             </>
           ) : null}
-          <a
-            className="pill primary"
-            href={p.url}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Ver sitio <ArrowUpRight />
-          </a>
+          {p.gallery?.map((shot) => (
+            <figure key={shot.src}>
+              <Screenshot {...shot} />
+              <figcaption>{shot.alt}</figcaption>
+            </figure>
+          ))}
+          {p.highlights?.length ? (
+            <>
+              <h3>Resultados</h3>
+              <ul className="list-disc pl-5">
+                {p.highlights.map((text) => (
+                  <li key={text}>{text}</li>
+                ))}
+              </ul>
+            </>
+          ) : null}
+          <div className="actions">
+            <a
+              className="pill primary"
+              href={p.url}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver sitio <ArrowUpRight />
+            </a>
+            {p.repoUrl && (
+              <a
+                className="pill"
+                href={p.repoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Repositorio <ArrowUpRight />
+              </a>
+            )}
+          </div>
         </article>
       </dialog>
     </section>

@@ -19,7 +19,12 @@ export function Header() {
             <a
               key={label}
               href={
-                label === "Sobre mí" ? "#sobre-mi" : "#" + label.toLowerCase()
+                "#" +
+                label
+                  .normalize("NFD")
+                  .replace(/\p{M}/gu, "")
+                  .toLowerCase()
+                  .replaceAll(" ", "-")
               }
               onClick={() => toggle(false)}
             >

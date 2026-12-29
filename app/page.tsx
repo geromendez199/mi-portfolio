@@ -25,7 +25,10 @@ export default function Home() {
         <div className="hero">
           <h1>{p.name}</h1>
           <div className="intro">
-            <div className="role">{p.title.split(" | ")[0]}</div>
+            <div className="role">{p.title}</div>
+            <small className="availability">
+              {p.location} · {p.availability}
+            </small>
             <p>{p.intro}</p>
             <div className="actions">
               <a className="pill primary" href="#proyectos">
@@ -37,6 +40,14 @@ export default function Home() {
                 download
               >
                 <Download /> Descargar CV
+              </a>
+            </div>
+            <div className="quick">
+              <a href={p.linkedin}>
+                LinkedIn <ArrowUpRight />
+              </a>
+              <a href={p.github}>
+                GitHub <ArrowUpRight />
               </a>
             </div>
           </div>
@@ -82,7 +93,7 @@ export default function Home() {
             })}
           </div>
         </section>
-        <section id="educación">
+        <section id="educacion">
           <h2>Educación</h2>
           {education.map(([title, place, date]) => (
             <div className="row" key={title}>
