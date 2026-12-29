@@ -12,4 +12,4 @@ Antes de publicar, ejecutá `npm run lint`, `npm run typecheck` y `npm run build
 
 ## GitHub Pages
 
-[Ver portfolio](https://geromendez199.github.io/mi-portfolio/). El código está en main. Para actualizar el sitio, ejecutá `npm run build:pages` y publicá el contenido de `out/`, incluido `.nojekyll`, en la raíz de la rama gh-pages.
+[Ver portfolio](https://geromendez199.github.io/mi-portfolio/). El código está en main. Para actualizar el sitio, ejecutá `npm run build:pages` y publicá el contenido de `out/`, incluido `.nojekyll`, en la raíz de la rama main.
