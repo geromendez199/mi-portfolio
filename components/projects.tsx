@@ -77,12 +77,12 @@ export default function Projects() {
             >
               <Preview project={item} index={i} />
               <div className="copy">
-                {item.badge && <small>{item.badge}</small>}
                 <h3>
                   {item.name}
                   <ArrowUpRight />
                 </h3>
                 <p>{item.subtitle}</p>
+                {item.badge && <small>{item.badge}</small>}
               </div>
             </button>
           ) : null,
@@ -115,8 +115,12 @@ export default function Projects() {
               <p>{p.panel}</p>
             </>
           )}
-          <h3>Stack</h3>
-          <p>{p.stack.join(" · ") || "Tecnologías sin especificar"}</p>
+          {p.stack?.length ? (
+            <>
+              <h3>Stack</h3>
+              <p>{p.stack.join(" · ")}</p>
+            </>
+          ) : null}
           <a
             className="pill primary"
             href={p.url}

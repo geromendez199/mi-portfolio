@@ -7,12 +7,15 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/-geromendez-/",
   github: "https://github.com/geromendez199",
   location: "Rafaela, Santa Fe, Argentina",
-  bio: "Estudiante de Ingeniería en Computación en la UNRaf y desarrollador web full-stack. Construyo tiendas online, marketplaces, sistemas de reservas y paneles de administración a medida con foco en operaciones reales, automatización y ventas registradas. Combino desarrollo de software con experiencia comercial en e-commerce, Mercado Libre y producción audiovisual con drones.",
+  intro:
+    "Creo tiendas y paneles para que los comercios puedan gestionar pedidos, precios y stock en un solo lugar.",
+  bio: "Estudio Ingeniería en Computación en la UNRaf y trabajo como desarrollador full-stack. En Insupec gestiono ventas en el local, la tienda online y Mercado Libre. Esa experiencia guía cómo diseño las herramientas que uso a diario. También hago fotografía y filmación aérea con drones.",
   cv: "/cv-geronimo-mendez.pdf",
   status: "Disponible para proyectos y posiciones full-stack",
 };
 export const sections = [
   "Proyectos",
+  "Sobre mí",
   "Experiencia",
   "Stack",
   "Educación",
@@ -37,7 +40,6 @@ export const projects: Project[] = [
     site: "E-commerce de Insupec S.A. con catálogo por categorías, buscador, carrito, envíos a todo el país y atención por WhatsApp.",
     panel:
       "Incluye panel de administración propio para gestionar, crear, importar y exportar productos, controlar stock, administrar pedidos, ver tráfico y valorizar el inventario.",
-    stack: [],
     image: "/proyectos/insupec.webp",
     color: "#305951",
     badge: "",
@@ -51,7 +53,6 @@ export const projects: Project[] = [
     site: "Sitio y tienda con catálogo, ofertas, programa de puntos, retiro en tienda o envío.",
     panel:
       "Su panel de control integra ventas online y en sucursal, punto de venta (POS), caja, cobros, facturación ARCA, remitos, cuentas corrientes, clientes, agenda y club de puntos.",
-    stack: [],
     image: "/proyectos/el-yagua.webp",
     color: "#3f507c",
     badge: "",
@@ -66,7 +67,6 @@ export const projects: Project[] = [
     site: "Plataforma para estudio de entrenamiento y rehabilitación vocal 100% online (Argentina, Chile, Colombia, México, EE. UU. y Uruguay). Incluye cuatro programas, detección automática de zona horaria, formulario de solicitud y WhatsApp con mensaje prellenado.",
     panel:
       "Panel interno para gestionar solicitudes, admisiones, comprobantes, programas, trayectoria, testimonios y biblioteca de archivos.",
-    stack: [],
     image: "/proyectos/etvek.webp",
     color: "#644876",
     badge: "",
@@ -80,7 +80,6 @@ export const projects: Project[] = [
     site: "Catálogo de alimentos para mascotas, artículos de limpieza y accesorios donde el cliente arma el carrito y envía el pedido por WhatsApp.",
     panel:
       "El panel administra pedidos, productos, precios y stock, club de puntos, importación desde Excel, categorías y marcas.",
-    stack: [],
     image: "/proyectos/guntern.webp",
     color: "#8b5839",
     badge: "",
@@ -95,7 +94,6 @@ export const projects: Project[] = [
     site: "Sitio profesional orientado a recibir proyectos de clientes.",
     panel:
       "Su panel permite subir y ordenar proyectos, editar servicios y portada, recibir pedidos de impresión con archivos adjuntos y utilizar una calculadora de costo real de trabajo y precio sugerido.",
-    stack: [],
     image: "/proyectos/sofir.webp",
     color: "#42414e",
     badge: "",
@@ -109,7 +107,6 @@ export const projects: Project[] = [
       "Encontrar una cancha libre para el grupo sin tener que consultar precios y horarios en cada club.",
     site: "En Tuki elegís la ciudad y el deporte, comparás horarios disponibles y precios, y reservás una cancha de pádel, tenis o fútbol 5. En Mis turnos podés consultar tus reservas.",
     panel: "",
-    stack: [],
     image: "/proyectos/tuki.webp",
     color: "#002d68",
     badge: "En desarrollo / Versión de prueba",
@@ -123,7 +120,6 @@ export const projects: Project[] = [
       "Comparar equipos disponibles en Rafaela cuando los avisos están dispersos y cada vendedor describe el producto de una manera distinta.",
     site: "Rafaela Tech reúne avisos de particulares que compran y venden iPhone, iPad y Mac. El buscador permite filtrar por modelo, color o capacidad. Las fichas muestran fotos, precio y, en los iPhone, el estado de la batería. Cada vendedor puede publicar y gestionar sus avisos.",
     panel: "",
-    stack: [],
     image: "/proyectos/rafaela-tech.webp",
     color: "#007aff",
   },
@@ -136,7 +132,6 @@ export const projects: Project[] = [
       "Recibir pedidos con el detalle de los productos elegidos y los datos de entrega sin tener que reunirlos mensaje por mensaje.",
     site: "El cliente explora el catálogo por categorías, agrega accesorios al carrito y envía el pedido por WhatsApp. La tienda confirma la disponibilidad y coordina el envío a domicilio.",
     panel: "",
-    stack: [],
     image: "/proyectos/hipermascota.webp",
     color: "#548319",
   },
@@ -216,7 +211,7 @@ export type Project = {
   problem: string;
   site: string;
   panel: string;
-  stack: string[];
+  stack?: string[];
   badge?: string;
   image?: string;
   color: string;

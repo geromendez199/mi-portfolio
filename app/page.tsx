@@ -4,7 +4,6 @@ import Projects from "../components/projects";
 import {
   ArrowDown,
   Download,
-  MapPin,
   ArrowUpRight,
   Mail,
   MessageCircle,
@@ -14,7 +13,7 @@ import {
   Wrench,
   Languages,
 } from "lucide-react";
-import Image from "next/image";
+
 export default function Home() {
   return (
     <>
@@ -24,23 +23,10 @@ export default function Home() {
       <Header />
       <main className="wrap" id="inicio">
         <div className="hero">
+          <h1>{p.name}</h1>
           <div className="intro">
-            <div className="status">
-              <i />
-              {p.status}
-            </div>
-            <h1>
-              {p.name.split(" ")[0]}
-              <br />
-              {p.name.split(" ")[1]}
-              <span>.</span>
-            </h1>
-            <div className="role">
-              {p.title.split(" | ")[0]}
-              <span className="separator"> | </span>
-              {p.title.split(" | ")[1]}
-            </div>
-            <p>{p.bio.split(". ")[1]}.</p>
+            <div className="role">{p.title.split(" | ")[0]}</div>
+            <p>{p.intro}</p>
             <div className="actions">
               <a className="pill primary" href="#proyectos">
                 Ver proyectos <ArrowDown />
@@ -54,27 +40,13 @@ export default function Home() {
               </a>
             </div>
           </div>
-          <div className="visual">
-            <div className="orbit" />
-            <Image
-              unoptimized
-              priority
-              src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/forma0.webp"}
-              width={1200}
-              height={1200}
-              alt=""
-            />
-            <small>
-              <MapPin /> Rafaela, AR
-            </small>
-          </div>
         </div>
         <Projects />
+        <section id="sobre-mi" className="about">
+          <h2>Sobre mí</h2>
+          <p>{p.bio}</p>
+        </section>
         <section id="experiencia">
-          <div className="about">
-            <h2>Sobre mí</h2>
-            <p>{p.bio}</p>
-          </div>
           <h2>Experiencia</h2>
           {experience.map(([role, company, date, city, description]) => (
             <div className="row" key={role}>
@@ -98,7 +70,10 @@ export default function Home() {
                 [Code2, PanelsTopLeft, ShoppingCart, Wrench, Languages][i] ||
                 Code2;
               return (
-                <article className="card copy" key={name}>
+                <article
+                  className="card copy last:odd:md:col-span-2"
+                  key={name}
+                >
                   <Icon />
                   <h3>{name}</h3>
                   <p>{list}</p>
@@ -119,13 +94,9 @@ export default function Home() {
             </div>
           ))}
         </section>
-        <footer id="contacto">
-          <h2>
-            Hablemos<span>.</span>
-          </h2>
-          <p>
-            {p.status} · {p.location}
-          </p>
+        <section id="contacto">
+          <h2>Hablemos</h2>
+          <p>{p.status}</p>
           <div className="actions">
             <a className="pill primary" href={"mailto:" + p.email}>
               <Mail />
@@ -147,8 +118,13 @@ export default function Home() {
               <ArrowUpRight />
             </a>
           </div>
-        </footer>
+        </section>
       </main>
+      <footer className="wrap">
+        <span>{p.name}</span>
+        <span>{p.location}</span>
+        <span>{new Date().getFullYear()}</span>
+      </footer>
     </>
   );
 }

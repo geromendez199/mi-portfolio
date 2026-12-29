@@ -12,13 +12,15 @@ export function Header() {
     >
       <div className="wrap flex items-center justify-between">
         <a className="logo" href="#inicio" onClick={() => toggle(false)}>
-          GM<span>.</span>
+          GM
         </a>
         <nav id="nav" className={open ? "open" : ""}>
           {sections.map((label) => (
             <a
               key={label}
-              href={"#" + label.toLowerCase()}
+              href={
+                label === "Sobre mí" ? "#sobre-mi" : "#" + label.toLowerCase()
+              }
               onClick={() => toggle(false)}
             >
               {label}
