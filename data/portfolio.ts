@@ -87,6 +87,33 @@ export const projects: Project[] = [
     badge: "",
   },
   {
+    name: "Rafaela Tech",
+    role: "Desarrollador Full-Stack",
+    scope: "Marketplace local de equipos Apple nuevos y usados",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Neon PostgreSQL",
+      "Cloudinary",
+      "Cloudflare Pages",
+    ],
+    highlights: [
+      "Wizard de publicación en 3 pasos con catálogos JSON precargados (modelo, color y capacidad)",
+      "Subida de hasta 3 fotos comprimidas en WebP y contacto directo por WhatsApp",
+      "Opción de publicaciones destacadas por 7 días con Mercado Pago",
+    ],
+    url: "https://rafaelatech.com/",
+    subtitle: "Marketplace de equipos Apple nuevos y usados en Rafaela",
+    categories: ["Marketplace"],
+    problem:
+      "Comparar equipos disponibles en Rafaela cuando los avisos están dispersos y cada vendedor describe el producto de una manera distinta.",
+    site: "Rafaela Tech reúne avisos de particulares que compran y venden iPhone, iPad y Mac. El buscador permite filtrar por modelo, color o capacidad. Las fichas muestran fotos, precio y, en los iPhone, el estado de la batería. Cada vendedor puede publicar y gestionar sus avisos.",
+    panel: "",
+    image: "/proyectos/rafaela-tech.webp",
+    color: "#007aff",
+  },
+  {
     name: "ETVEK",
     role: "Desarrollador Full-Stack",
     scope: "Sitio institucional y panel de gestión",
@@ -143,33 +170,6 @@ export const projects: Project[] = [
     image: "/proyectos/sofir.webp",
     color: "#42414e",
     badge: "",
-  },
-  {
-    name: "Rafaela Tech",
-    role: "Desarrollador Full-Stack",
-    scope: "Marketplace local de equipos Apple nuevos y usados",
-    stack: [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "Neon PostgreSQL",
-      "Cloudinary",
-      "Cloudflare Pages",
-    ],
-    highlights: [
-      "Wizard de publicación en 3 pasos con catálogos JSON precargados (modelo, color y capacidad)",
-      "Subida de hasta 3 fotos comprimidas en WebP y contacto directo por WhatsApp",
-      "Opción de publicaciones destacadas por 7 días con Mercado Pago",
-    ],
-    url: "https://rafaelatech.com/",
-    subtitle: "Marketplace de equipos Apple nuevos y usados en Rafaela",
-    categories: ["Marketplace"],
-    problem:
-      "Comparar equipos disponibles en Rafaela cuando los avisos están dispersos y cada vendedor describe el producto de una manera distinta.",
-    site: "Rafaela Tech reúne avisos de particulares que compran y venden iPhone, iPad y Mac. El buscador permite filtrar por modelo, color o capacidad. Las fichas muestran fotos, precio y, en los iPhone, el estado de la batería. Cada vendedor puede publicar y gestionar sus avisos.",
-    panel: "",
-    image: "/proyectos/rafaela-tech.webp",
-    color: "#007aff",
   },
   {
     name: "Hipermascota Rafaela",
@@ -254,12 +254,16 @@ export const stack = [
     "Next.js, React, Tailwind CSS, Node.js (inicial/intermedio).",
   ],
   [
+    "Bases de datos & Deploy",
+    "PostgreSQL, Supabase, Neon PostgreSQL, Cloudinary, Cloudflare Pages, Vercel.",
+  ],
+  [
     "E-commerce & Operaciones",
     "Mercado Libre avanzado, Mercado Ads, gestión de catálogo, promociones, Mercado Envíos, reputación, posventa y métricas comerciales.",
   ],
   [
     "Herramientas & Diseño",
-    "GitHub · Desarrollo asistido por IA (Codex, ChatGPT) · Diseño técnico (AutoCAD 2D, SolidWorks).",
+    "Git, GitHub · Desarrollo asistido por IA (Codex, ChatGPT) · Diseño técnico (AutoCAD 2D, SolidWorks).",
   ],
   ["Idiomas", "Español (Nativo) | Inglés (Intermedio / Alto)."],
 ];

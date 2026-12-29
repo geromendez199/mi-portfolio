@@ -1,3 +1,3 @@
-:HL["/mi-portfolio/_next/static/css/02fa692db853325f.css","style"]
+:HL["/mi-portfolio/_next/static/css/ca836ef06994cd52.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"g1El0sLw8izC20GKe88VN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"2emTt9zYWlL33HIEWE6sO","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

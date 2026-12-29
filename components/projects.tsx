@@ -160,7 +160,7 @@ export default function Projects() {
           ))}
           {p.highlights?.length ? (
             <>
-              <h3>Resultados</h3>
+              <h3>Aspectos técnicos destacados</h3>
               <ul className="list-disc pl-5">
                 {p.highlights.map((text) => (
                   <li key={text}>{text}</li>
@@ -177,15 +177,17 @@ export default function Projects() {
             >
               Ver sitio <ArrowUpRight />
             </a>
-            {p.repoUrl && (
+            {p.repoUrl ? (
               <a
                 className="pill"
                 href={p.repoUrl}
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Repositorio <ArrowUpRight />
+                Ver código <ArrowUpRight />
               </a>
+            ) : (
+              <small className="self-center">Código privado</small>
             )}
           </div>
         </article>

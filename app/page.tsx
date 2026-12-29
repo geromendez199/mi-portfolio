@@ -8,6 +8,7 @@ import {
   Mail,
   MessageCircle,
   Code2,
+  Database,
   PanelsTopLeft,
   ShoppingCart,
   Wrench,
@@ -75,16 +76,19 @@ export default function Home() {
         </section>
         <section id="stack">
           <h2>Stack y habilidades</h2>
-          <div className="grid md:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 md:auto-rows-fr gap-4">
             {stack.map(([name, list], i) => {
               const Icon =
-                [Code2, PanelsTopLeft, ShoppingCart, Wrench, Languages][i] ||
-                Code2;
+                [
+                  Code2,
+                  PanelsTopLeft,
+                  Database,
+                  ShoppingCart,
+                  Wrench,
+                  Languages,
+                ][i] || Code2;
               return (
-                <article
-                  className="card copy last:odd:md:col-span-2"
-                  key={name}
-                >
+                <article className="card copy" key={name}>
                   <Icon />
                   <h3>{name}</h3>
                   <p>{list}</p>
