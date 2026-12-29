@@ -33,9 +33,12 @@ export const categories = [
 export const projects: Project[] = [
   {
     name: "Insupec",
-    role: "Desarrollo web",
-    scope:
-      "Desarrollé la tienda y el panel que uso en mi trabajo comercial para gestionar productos, pedidos e inventario.",
+    role: "Desarrollador Full-Stack & Responsable Comercial",
+    scope: "E-commerce público y panel de administración propio",
+    highlights: [
+      "Catálogo por categorías, buscador, carrito y envíos a todo el país con atención por WhatsApp",
+      "Panel admin con creación, importación/exportación masiva de productos, control de stock, pedidos y valorización de inventario",
+    ],
     url: "https://www.insupec.com.ar",
     subtitle: "Tienda online + panel de administración | Insumos pecuarios",
     categories: ["E-commerce"],
@@ -50,9 +53,12 @@ export const projects: Project[] = [
   },
   {
     name: "El Yagua Hospital Veterinario",
-    role: "Desarrollo web",
-    scope:
-      "Integré la tienda y el punto de venta en un panel que reúne caja, cobros y facturación ARCA.",
+    role: "Desarrollador Full-Stack",
+    scope: "Tienda online y panel de gestión integral (/admin)",
+    highlights: [
+      "Unifica operación de mostrador y venta online con retiro en sucursal o envío",
+      "Panel integral con POS, caja, cobros, facturación ARCA, remitos, cuentas corrientes, clientes, agenda y club de puntos",
+    ],
     url: "https://elyagua.com",
     subtitle: "Tienda online + panel de gestión integral | Rafaela",
     categories: ["E-commerce", "SaaS / Paneles"],
@@ -66,9 +72,8 @@ export const projects: Project[] = [
   },
   {
     name: "ETVEK",
-    role: "Desarrollo web",
-    scope:
-      "Desarrollé el formulario con detección de zona horaria y el panel para gestionar las admisiones.",
+    role: "Desarrollador Full-Stack",
+    scope: "Sitio institucional y panel de gestión",
     url: "https://etvek-web.vercel.app",
     subtitle:
       "Sitio institucional + panel | Estudio Técnico Vocal de Eliana Kestler",
@@ -83,9 +88,8 @@ export const projects: Project[] = [
   },
   {
     name: "Forrajería Guntern",
-    role: "Desarrollo web",
-    scope:
-      "Conecté el carrito con WhatsApp y desarrollé la gestión de precios y stock con importación desde Excel.",
+    role: "Desarrollador Full-Stack",
+    scope: "Tienda con pedidos por WhatsApp y panel de administración",
     url: "https://guntern-tienda.vercel.app",
     subtitle: "Tienda con pedidos por WhatsApp + panel | Rafaela",
     categories: ["E-commerce"],
@@ -99,9 +103,8 @@ export const projects: Project[] = [
   },
   {
     name: "Sofir Studio",
-    role: "Desarrollo web",
-    scope:
-      "Implementé la gestión de contenidos, la recepción de archivos y la calculadora de costos y precios.",
+    role: "Desarrollador Full-Stack",
+    scope: "Sitio profesional y panel de contenidos",
     url: "https://www.sofirstudio.website",
     subtitle:
       "Sitio profesional + panel de contenidos | Medios audiovisuales y digitales",
@@ -116,9 +119,21 @@ export const projects: Project[] = [
   },
   {
     name: "Rafaela Tech",
-    role: "Desarrollo web",
-    scope:
-      "Implementé la búsqueda por características del equipo y la gestión de avisos para vendedores.",
+    role: "Desarrollador Full-Stack",
+    scope: "Marketplace local de equipos Apple nuevos y usados",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Neon PostgreSQL",
+      "Cloudinary",
+      "Cloudflare Pages",
+    ],
+    highlights: [
+      "Wizard de publicación en 3 pasos con catálogos JSON precargados (modelo, color y capacidad)",
+      "Subida de hasta 3 fotos comprimidas en WebP y contacto directo por WhatsApp",
+      "Opción de publicaciones destacadas por 7 días con Mercado Pago",
+    ],
     url: "https://rafaelatech.com/",
     subtitle: "Marketplace de equipos Apple nuevos y usados en Rafaela",
     categories: ["Marketplace"],
@@ -131,9 +146,8 @@ export const projects: Project[] = [
   },
   {
     name: "Hipermascota Rafaela",
-    role: "Desarrollo web",
-    scope:
-      "Desarrollé el catálogo y el carrito para enviar el detalle del pedido y los datos de entrega por WhatsApp.",
+    role: "Desarrollador Full-Stack",
+    scope: "Tienda de accesorios para mascotas con pedidos por WhatsApp",
     url: "https://hipermascotarafaelaweb.vercel.app/",
     subtitle: "Tienda de accesorios para mascotas con pedidos por WhatsApp",
     categories: ["E-commerce"],
@@ -146,9 +160,8 @@ export const projects: Project[] = [
   },
   {
     name: "Tuki",
-    role: "Desarrollo web",
-    scope:
-      "Desarrollé la búsqueda de turnos por ciudad y deporte y la consulta de reservas.",
+    role: "Desarrollador Full-Stack",
+    scope: "Plataforma de reservas de canchas (pádel, tenis y fútbol 5)",
     url: "https://tuki-app.com.ar",
     subtitle: "Reservas de canchas de pádel, tenis y fútbol 5",
     categories: ["Reservas"],
